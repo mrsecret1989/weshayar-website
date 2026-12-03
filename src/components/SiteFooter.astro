@@ -1,0 +1,15 @@
+---
+// Footer of every page. `home` keeps the section links on the page itself.
+import Brand from './Brand.astro';
+const { home = false } = Astro.props;
+const at = (hash) => (home ? hash : `/${hash}`);
+---
+<footer class="site-footer wrap">
+<Brand href={home ? '#' : '/'} />
+<div class="footer-groups">
+<nav aria-label="ڕێنیشاندەر"><ul><li><a href={at('#features')}>یارییەکە</a></li><li><a href={at('#how')}>چۆن یاری بکەم؟</a></li><li><a href={at('#faq')}>پرسیارەکان</a></li></ul></nav>
+<nav aria-label="پەڕە یاساییەکان"><ul><li><a href="/privacy">تایبەتمەندی</a></li><li><a href="/terms">مەرجەکان</a></li><li><a href="/delete-account">سڕینەوەی هەژمار</a></li><li><a href="mailto:contact@pelepit.com" lang="en"><bdi>contact@pelepit.com</bdi></a></li></ul></nav>
+<nav aria-label="تۆڕە کۆمەڵایەتییەکان"><ul lang="en"><li><a href="https://www.instagram.com/pelepit_com/" rel="me noopener" target="_blank">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61597094095850" rel="me noopener" target="_blank">Facebook</a></li><li><a href="https://www.tiktok.com/@pelepit" rel="me noopener" target="_blank">TikTok</a></li><li><a href="https://www.youtube.com/@PelepitGame" rel="me noopener" target="_blank">YouTube</a></li><li><a href="https://www.snapchat.com/add/pelepit" rel="me noopener" target="_blank">Snapchat</a></li></ul></nav>
+</div>
+<p class="copyright"><bdi lang="en" dir="ltr">© {new Date().getFullYear()} Hima Digital Co. · Pelepit</bdi></p>
+</footer>

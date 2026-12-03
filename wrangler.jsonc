@@ -2,6 +2,8 @@
   "name": "pelepit",
   "compatibility_date": "2026-10-19",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    // Unknown paths get dist/404.html (src/pages/404.astro) with a 404 status instead of an empty response.
+    "not_found_handling": "404-page"
   }
 }
